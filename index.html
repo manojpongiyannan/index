@@ -1,0 +1,74 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+     <form action="">
+        <fieldset>
+            <legend>User Form Details</legend>
+            <label for="na">Name:</label>
+            <input type="text" required multiple placeholder="nAME" minlength="3" maxlength="20" id="na"> <br> <br>
+            <label for="em">Email:</label>
+            <input type="email" pattern="^[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}$" placeholder="Email" id="em">
+            <br>
+            <br>
+            <input type="color">
+            <br>
+            <label for="pa">Password: </label>
+            <input type="password" pattern="/^(?=.*[a-z])(?=.*[A-Z])(?=.*\d)(?=.*[@$!%*?&])[A-Za-z\d@$!%*?&]{8,}$/"
+                placeholder="Password" id="pa">
+            <br>
+            <br>
+            <input type="datetime-local" placeholder="Date-Month-Year Time">
+            <br>
+            <label for="male">Male</label>
+            <input type="radio" id="male" name="gender">
+            <label for="female">Female</label>
+            <input type="radio" id="female" name="gender"> <br>
+            <br>
+            <input type="checkbox" id="ch">
+            <label for="ch">I Agree Terms and conditions</label> <br>
+            <input type="file" accept=".jpg,.jpeg,.png">
+            <br>
+            <input type="image"
+                src="https://tse1.mm.bing.net/th/id/OIP.0ZHJivkXldzUnLiboVKo2AHaEP?rs=1&pid=ImgDetMain&o=7&rm=3"
+                width="300px" height="300px"> <br>
+            <input type="number" min="18" max="40"> <br>
+            <input type="range" max="100" value="80"> <br>
+            <button type="submit">Submit</button>
+            <input type="submit">
+            <input type="reset">
+            <input type="search" placeholder="Search">
+            <br>
+            <input type="url" placeholder="Url">
+
+
+            <select name="" id="">
+                <optgroup label="Non-Veg">
+                    <option value="">Briyani</option>
+                    <option value="">Chicken 65</option>
+                </optgroup>
+                <optgroup label="Veg">
+                    <option value="">Lemon Rice</option>
+                    <option value="">Ghee Rice</option>
+                </optgroup>
+            </select>
+            <textarea name="" placeholder="Enter trhe big text" required  id=""></textarea>
+
+
+            <label for="cor">Course</label>
+            <input type="text" id="cor" placeholder="course" list="course">
+
+            <datalist id="course">
+                <option value="HTML"></option>
+                <option value="CSS"></option>
+                <option value="Js"></option>
+                <option value="React"></option>
+                <option value="Express"></option>
+            </datalist>
+        </fieldset>
+    </form>
+</body>
+</html>
